@@ -1,7 +1,7 @@
 <div align="center">
   <img src="logo/logo.png" alt="TAKTIK - Instagram Bot & TikTok Automation Tool" width="500"/>
   
-  <h1>🚀 Instagram Bot & TikTok Automation Tool</h1>
+  <h1>🚀 Instagram Bot & TikTok Automation Tool (Forked)</h1>
   
   <p><strong>Open Source Instagram Automation Bot</strong></p>
   
